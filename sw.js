@@ -1,7 +1,7 @@
 // ポケカ練習 のサービスワーカー（スマホでアプリとして使う・電波がないときも開けるようにする）
 // アプリ本体：通信できるときは最新を取りにいき、できないときは保存しておいたものを使う
 // カードの画像：一度表示したものを保存して、次から速く出す（数が多くなったら古いものから消す）
-const VERSION = '20261217181452'
+const VERSION = '20261217195644'
 const SHELL = 'pokeca-shell-' + VERSION
 const IMAGES = 'pokeca-images-v1'
 const MAX_IMAGES = 400
