@@ -1,0 +1,17 @@
+{
+  "name": "ポケカ練習",
+  "short_name": "ポケカ練習",
+  "description": "ポケモンカードのデッキ構築と対戦の練習アプリ（個人用）",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#101219",
+  "theme_color": "#1c1f2b",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
